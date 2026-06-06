@@ -1,0 +1,22 @@
+Job Title: Data Scientist
+
+We are looking for a talented Data Scientist to join our analytics team.
+
+Requirements:
+- 3+ years of experience in data science or machine learning
+- Strong programming skills in Python and SQL
+- Experience with machine learning frameworks (TensorFlow, PyTorch, or scikit-learn)
+- Knowledge of NLP and deep learning is a plus
+- Excellent communication and problem-solving skills
+- Bachelor's or Master's degree in Computer Science, Statistics, or related field
+
+Responsibilities:
+- Develop and deploy machine learning models
+- Analyze large datasets to extract insights
+- Collaborate with cross-functional teams
+- Present findings to stakeholders
+
+Nice to have:
+- Experience with cloud platforms (AWS, GCP, or Azure)
+- Knowledge of MLOps practices
+- Published research in ML/AI

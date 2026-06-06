@@ -1,0 +1,27 @@
+Jane Smith
+Email: jane.smith@email.com
+
+PROFESSIONAL SUMMARY
+Marketing professional with 6 years of experience in digital marketing and analytics.
+
+SKILLS
+- Marketing Analytics
+- Google Analytics
+- Excel
+- Tableau
+- Social Media Marketing
+- Content Strategy
+
+EXPERIENCE
+Marketing Manager | DigitalAgency (2020-Present)
+- Managed social media campaigns
+- Analyzed marketing metrics using Excel
+- Created monthly performance reports
+
+Marketing Analyst | BrandCorp (2018-2020)
+- Prepared sales reports
+- Coordinated with sales team
+
+EDUCATION
+Bachelor of Business Administration, Marketing Major
+State University (2018)

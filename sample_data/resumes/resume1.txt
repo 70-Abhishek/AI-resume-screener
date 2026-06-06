@@ -1,0 +1,30 @@
+John Doe
+Email: john.doe@email.com | Phone: (555) 123-4567
+
+SUMMARY
+Senior Data Scientist with 5 years of experience in machine learning and analytics. 
+Expert in Python, SQL, and deep learning frameworks.
+
+SKILLS
+- Programming: Python, SQL, R, Java
+- ML/DL: TensorFlow, PyTorch, scikit-learn, Keras
+- NLP: BERT, Transformers, NLTK
+- Data: Pandas, NumPy, SQL databases
+- Cloud: AWS (S3, EC2, SageMaker)
+
+EXPERIENCE
+Senior Data Scientist | TechCorp (2021-Present)
+- Developed NLP models for customer feedback analysis
+- Built recommendation systems using deep learning
+- Reduced model inference time by 40%
+
+Data Scientist | DataSolutions (2019-2021)
+- Created predictive models for sales forecasting
+- Automated data pipelines using Python and SQL
+
+EDUCATION
+M.S. in Computer Science, Stanford University (2019)
+B.S. in Mathematics, UC Berkeley (2017)
+
+PUBLICATIONS
+"Advanced NLP Techniques for Text Classification" - NeurIPS 2022
